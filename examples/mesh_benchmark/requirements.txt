@@ -1,0 +1,7 @@
+# Mesh Routing Benchmark Suite Dependencies
+
+# Visualization
+matplotlib>=3.5.0
+
+# Numerical operations
+numpy>=1.21.0
